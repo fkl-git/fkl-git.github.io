@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://joshmichaelluistro.com/sitemap.xml
