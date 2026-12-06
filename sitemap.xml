@@ -1,2 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://joshmichaelluistro.com/</loc></url><url><loc>https://joshmichaelluistro.com/read/</loc></url><url><loc>https://joshmichaelluistro.com/read/about.html</loc></url><url><loc>https://joshmichaelluistro.com/read/philippine-fiscal-sustainability.html</loc><lastmod>2026-06-08</lastmod></url><url><loc>https://joshmichaelluistro.com/read/fiscal-space.html</loc></url><url><loc>https://joshmichaelluistro.com/read/development-as-constraint.html</loc></url><url><loc>https://joshmichaelluistro.com/read/experiences.html</loc></url><url><loc>https://joshmichaelluistro.com/read/midnight.html</loc></url><url><loc>https://joshmichaelluistro.com/read/converge-ict-valuation.html</loc></url><url><loc>https://joshmichaelluistro.com/read/currently.html</loc></url><url><loc>https://joshmichaelluistro.com/read/photography.html</loc></url><url><loc>https://joshmichaelluistro.com/read/imf-philippines-2025.html</loc><lastmod>2025-12-14</lastmod></url><url><loc>https://joshmichaelluistro.com/read/cpbrd-sovereign-debt.html</loc></url><url><loc>https://joshmichaelluistro.com/read/contact.html</loc></url><url><loc>https://joshmichaelluistro.com/places/arrival.html</loc></url><url><loc>https://joshmichaelluistro.com/places/research.html</loc></url><url><loc>https://joshmichaelluistro.com/places/writing.html</loc></url><url><loc>https://joshmichaelluistro.com/places/experiments.html</loc></url><url><loc>https://joshmichaelluistro.com/places/library.html</loc></url><url><loc>https://joshmichaelluistro.com/places/gallery.html</loc></url><url><loc>https://joshmichaelluistro.com/places/observation.html</loc></url><url><loc>https://joshmichaelluistro.com/places/station.html</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://joshmichaelluistro.com/</loc>
+  </url>
+
+  <url>
+    <loc>https://joshmichaelluistro.com/about.html</loc>
+  </url>
+
+  <url>
+    <loc>https://joshmichaelluistro.com/projects.html</loc>
+  </url>
+
+  <url>
+    <loc>https://joshmichaelluistro.com/writing.html</loc>
+  </url>
+
+  <url>
+    <loc>https://joshmichaelluistro.com/contact.html</loc>
+  </url>
+
+  <url>
+    <loc>https://joshmichaelluistro.com/research/philippine-fiscal-sustainability.html</loc>
+  </url>
+
+  <url>
+    <loc>https://joshmichaelluistro.com/notes/fiscal-space.html</loc>
+  </url>
+
+  <url>
+    <loc>https://joshmichaelluistro.com/notes/development-as-constraint.html</loc>
+  </url>
+
+  <url>
+    <loc>https://joshmichaelluistro.com/tools/debt-dynamics.html</loc>
+  </url>
+
+  <url>
+  <loc>https://joshmichaelluistro.com/tools/clearing-point.html</loc>
+</url>
+
+</urlset>
